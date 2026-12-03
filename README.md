@@ -148,6 +148,12 @@ Technical Books
          alt="Cyber Security Book"
          width="200">
   </a>
+ </a>
+  <a href="Analytics.png">
+    <img src="Analytics.png"
+         alt="Analytics Book"
+         width="200">
+  </a>
 </p>
 
 ##
