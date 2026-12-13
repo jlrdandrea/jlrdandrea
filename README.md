@@ -45,7 +45,7 @@ Management Books
 
 <p align="center">
   </a>
-  <a href="02 - IT Governance.png">
+  <a href="https://01a197a9-6b01-6bca-0b7b-1ef076e31c54.share.connect.posit.cloud/chapter08.html">
     <img src="02 - IT Governance.png"
          alt="AI Governance Book"
          width="200">
