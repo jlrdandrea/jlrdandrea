@@ -158,7 +158,7 @@ Technical Books
 
 ##
 Training
-* [Professional Training Summary](https://jdan.shinyapps.io/Training/)
+* [Professional Training Summary](https://jdan.shinyapps.io/Training/](https://01a28054-a549-4467-1531-432979ba116b.share.connect.posit.cloud/)
 
 ##
 POC - Proof of Concept
