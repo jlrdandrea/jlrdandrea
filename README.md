@@ -41,6 +41,22 @@ Certifications
 * [ITIL the framework for the management of IT-enabled services](https://www.axelos.com/certifications/itil-service-management)
 
 ##
+Training
+* [Professional Training Summary](https://01a28054-a549-4467-1531-432979ba116b.share.connect.posit.cloud/)
+
+##
+POC - Proof of Concept
+* [Patern Recognition](https://01a1a778-4000-b89f-2e42-10787b9d8042.share.connect.posit.cloud/)
+* [Schedule](https://01a1a782-224c-4b81-b70a-d0b951f6c834.share.connect.posit.cloud/)
+
+## 
+Mockups
+* [IT Governance](https://jdan.shinyapps.io/ITGovernance/)
+* [IT Portfolio Management Dashboard](https://jdan.shinyapps.io/ITPortfolioManagement/)
+* [Scrum Team](https://jdan.shinyapps.io/ShinyBasicTemplate2025/)
+* [Scrum Metrics](https://jdan.shinyapps.io/ScrumMetrics/)
+
+##
 Management Books
 
 <p align="center">
@@ -155,22 +171,6 @@ Technical Books
          width="200">
   </a>
 </p>
-
-##
-Training
-* [Professional Training Summary](https://01a28054-a549-4467-1531-432979ba116b.share.connect.posit.cloud/)
-
-##
-POC - Proof of Concept
-* [Patern Recognition](https://01a1a778-4000-b89f-2e42-10787b9d8042.share.connect.posit.cloud/)
-* [Schedule](https://01a1a782-224c-4b81-b70a-d0b951f6c834.share.connect.posit.cloud/)
-
-## 
-Mockups
-* [IT Governance](https://jdan.shinyapps.io/ITGovernance/)
-* [IT Portfolio Management Dashboard](https://jdan.shinyapps.io/ITPortfolioManagement/)
-* [Scrum Team](https://jdan.shinyapps.io/ShinyBasicTemplate2025/)
-* [Scrum Metrics](https://jdan.shinyapps.io/ScrumMetrics/)
 
 ## 
 <p align="center">
